@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, test, vi } from 'vitest';
-import { lookupIp, lookupIps, parseIps, withPartial } from '../src/lib/common';
+import { lookupIp, lookupIps, parseIps, USER_AGENT, withPartial } from '../src/lib/common';
 import { API_KEY, stubFetch } from './helpers';
 
 afterEach(() => vi.unstubAllGlobals());
@@ -8,11 +8,13 @@ const KEYLESS = { ip: '185.220.101.1', is_bogon: false, is_vpn: false, is_relay:
 const FULL = { ...KEYLESS, is_hosting: true, is_cdn: false, is_resproxy: false, is_dcproxy: false, is_mobproxy: false, is_pubproxy: false };
 
 describe('lookup ip', () => {
-  test('sends the key as a Bearer header to GET /{ip}', async () => {
+  test('sends the key as a Bearer header and the brand first in the User-Agent to GET /{ip}', async () => {
     const seen = stubFetch(() => ({ body: FULL }));
     const answer = await lookupIp(API_KEY, ' 185.220.101.1 ');
     expect(seen.map((r) => `${r.method} ${r.url}`)).toEqual(['GET https://api.vpndetection.io/185.220.101.1']);
     expect(seen[0].headers.get('authorization')).toBe(`Bearer ${API_KEY}`);
+    expect(seen[0].headers.get('user-agent')).toBe(USER_AGENT);
+    expect(USER_AGENT).toMatch(/^vpndetection-activepieces\/\d+\.\d+\.\d+$/);
     expect(withPartial(answer).partial).toBe(false);
   });
 
@@ -46,6 +48,7 @@ describe('lookup ips', () => {
     expect(seen[0].method).toBe('POST');
     expect(seen[0].path).toBe('/batch');
     expect(seen[0].body).toEqual({ ips: ['1.1.1.1', 'nope'] });
+    expect(seen[0].headers.get('user-agent')).toBe(USER_AGENT);
     expect(answer.errors['nope'].status).toBe(400);
   });
 

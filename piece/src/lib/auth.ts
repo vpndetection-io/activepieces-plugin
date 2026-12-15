@@ -1,6 +1,6 @@
 import { HttpMethod, httpClient } from '@activepieces/pieces-common';
 import { PieceAuth } from '@activepieces/pieces-framework';
-import { VPNDETECTION_API_URL } from './common';
+import { USER_AGENT, VPNDETECTION_API_URL } from './common';
 
 export const vpndetectionAuth = PieceAuth.SecretText({
   displayName: 'API Key',
@@ -13,7 +13,7 @@ A free key answers the VPN, Tor and relay flags, location and ASN. A paid plan, 
       await httpClient.sendRequest({
         method: HttpMethod.GET,
         url: `${VPNDETECTION_API_URL}/api/v1/entitlement`,
-        headers: { Authorization: `Bearer ${auth}` },
+        headers: { Authorization: `Bearer ${auth}`, 'User-Agent': USER_AGENT },
       });
       return { valid: true };
     } catch {

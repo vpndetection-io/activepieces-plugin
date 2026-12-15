@@ -2,6 +2,11 @@ import { HttpError, HttpMethod, httpClient } from '@activepieces/pieces-common';
 
 export const VPNDETECTION_API_URL = 'https://api.vpndetection.io';
 
+// The piece's own version, held to package.json's by a test. The User-Agent names the brand first, as every
+// VPNDetection client does.
+export const PIECE_VERSION = '0.0.2';
+export const USER_AGENT = `vpndetection-activepieces/${PIECE_VERSION}`;
+
 // The most addresses POST /batch takes in one call.
 export const MAX_BATCH = 1000;
 
@@ -24,7 +29,7 @@ async function call<T>(params: { method: HttpMethod; path: string; apiKey: strin
     const response = await httpClient.sendRequest<T>({
       method: params.method,
       url: `${VPNDETECTION_API_URL}${params.path}`,
-      headers: { Authorization: `Bearer ${params.apiKey}` },
+      headers: { Authorization: `Bearer ${params.apiKey}`, 'User-Agent': USER_AGENT },
       body: params.body,
     });
     return response.body;

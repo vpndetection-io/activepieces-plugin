@@ -1,5 +1,8 @@
+import { readFileSync } from 'fs';
+import path from 'path';
 import { describe, expect, test } from 'vitest';
 import { vpndetection } from '../src/index';
+import { PIECE_VERSION } from '../src/lib/common';
 
 describe('piece metadata', () => {
   const actions = Object.values(vpndetection.actions());
@@ -12,5 +15,10 @@ describe('piece metadata', () => {
       expect(action.aiMetadata?.idempotent, action.name).toBe(true);
       expect(action.classification, action.name).toBe('READ');
     }
+  });
+
+  test("the User-Agent's version is package.json's", () => {
+    const pkg = JSON.parse(readFileSync(path.join(__dirname, '..', 'package.json'), 'utf8')) as { version: string };
+    expect(PIECE_VERSION).toBe(pkg.version);
   });
 });
