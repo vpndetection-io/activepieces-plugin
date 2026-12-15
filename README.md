@@ -16,7 +16,7 @@ In Activepieces, open Settings, then My Pieces, choose Install Piece, and enter 
 | Action | Answers |
 |---|---|
 | Lookup IP | One address: whether it's a VPN, a proxy, Tor or a relay, with its country and network |
-| Lookup IPs | Up to 1,000 addresses in one request, each answered as Lookup IP answers it |
+| Lookup IPs | Up to 1,000 addresses in one request on a paid plan, each answered as Lookup IP answers it |
 
 Each action returns the API's answer as is, with `partial` set when the key's plan left a field out. A request the API refuses fails the step with the API's own message.
 
