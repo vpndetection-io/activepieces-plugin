@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 0.0.3 - 2026-12-15
+
+### Fixes
+
+- Send `vpndetection-activepieces/<version>` as the User-Agent ([`5e469a1`](https://github.com/vpndetection-io/activepieces-plugin/commit/5e469a170e1b48afec18e9fb6ff9db0c7ba09ee3))
+
 ## 0.0.2 - 2026-12-15
 
 ### Fixes
