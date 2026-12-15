@@ -31,6 +31,12 @@ describe('lookup ip', () => {
     stubFetch(() => ({ status: 400, body: { error: 'not a valid IP address' } }));
     await expect(lookupIp(API_KEY, 'nope')).rejects.toThrow('VPNDetection answered 400: not a valid IP address');
   });
+
+  test('an empty value fails the step before any request, naming what is missing', async () => {
+    const seen = stubFetch(() => ({ body: FULL }));
+    await expect(lookupIp(API_KEY, ' ')).rejects.toThrow('The IP address is empty.');
+    expect(seen).toEqual([]);
+  });
 });
 
 describe('lookup ips', () => {

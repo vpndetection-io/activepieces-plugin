@@ -38,8 +38,18 @@ async function call<T>(params: { method: HttpMethod; path: string; apiKey: strin
   }
 }
 
+// A field mapped from an earlier step can resolve empty when the flow runs, which the builder's required check never
+// sees. Sent as is, it would reach the API as GET / and fail with a 404 that says nothing about the field.
+function pathPart(value: string | undefined, what: string): string {
+  const trimmed = (value ?? '').trim();
+  if (trimmed === '') {
+    throw new Error(`${what} is empty. If it's mapped from an earlier step, that step's output didn't hold one.`);
+  }
+  return encodeURIComponent(trimmed);
+}
+
 export async function lookupIp(apiKey: string, ip: string): Promise<LookupResult> {
-  return call<LookupResult>({ method: HttpMethod.GET, path: `/${encodeURIComponent(ip.trim())}`, apiKey });
+  return call<LookupResult>({ method: HttpMethod.GET, path: `/${pathPart(ip, 'The IP address')}`, apiKey });
 }
 
 export type BatchAnswer = {
