@@ -1,0 +1,9 @@
+{
+  "name": "activepieces-piece-vpndetection",
+  "description": "Official VPNDetection piece for Activepieces.",
+  "keywords": ["activepieces", "activepieces-piece", "vpndetection", "ip-address"],
+  "homepage": "https://github.com/vpndetection-io/activepieces-plugin#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/vpndetection-io/activepieces-plugin.git" },
+  "license": "MIT",
+  "logoUrl": "https://s3.vpndetection.io/vpndetection-public/brand/mark.svg"
+}
