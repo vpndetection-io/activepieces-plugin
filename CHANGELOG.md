@@ -4,7 +4,7 @@ What each release changed for you, newest first. Each line is a commit's summary
 
 ## 0.0.2 - 2026-12-15
 
-### Bug Fixes
+### Fixes
 
 - Fail an empty IP address before any request ([`24f515d`](https://github.com/vpndetection-io/activepieces-plugin/commit/24f515d91e622a74e3e9928386efee1610a7339a))
 
