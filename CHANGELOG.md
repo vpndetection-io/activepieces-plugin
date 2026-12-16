@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 0.0.4 - 2026-12-16
+
+### Fixes
+
+- Publish to npm as `@vpndetection/activepieces-piece`, which Activepieces' MCP tools can find by name: install the piece under that name from now on ([`86ef6fc`](https://github.com/vpndetection-io/activepieces-plugin/commit/86ef6fc6613a471b8cd19735d33d079bb5f36039))
+
 ## 0.0.3 - 2026-12-15
 
 ### Fixes
