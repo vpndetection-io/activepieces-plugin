@@ -1,5 +1,5 @@
 {
-  "name": "activepieces-piece-vpndetection",
+  "name": "@vpndetection/activepieces-piece",
   "description": "Official VPNDetection piece for Activepieces.",
   "keywords": ["activepieces", "activepieces-piece", "vpndetection", "ip-address"],
   "homepage": "https://github.com/vpndetection-io/activepieces-plugin#readme",

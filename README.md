@@ -1,6 +1,6 @@
 # [<img src="https://s3.vpndetection.io/vpndetection-public/brand/mark.svg" alt="VPNDetection" height="28"/>](https://vpndetection.io/) VPNDetection Activepieces Piece
 
-[![npm](https://img.shields.io/npm/v/activepieces-piece-vpndetection)](https://www.npmjs.com/package/activepieces-piece-vpndetection)
+[![npm](https://img.shields.io/npm/v/@vpndetection/activepieces-piece)](https://www.npmjs.com/package/@vpndetection/activepieces-piece)
 [![license](https://img.shields.io/github/license/vpndetection-io/activepieces-plugin)](LICENSE)
 
 The official [VPNDetection](https://vpndetection.io) piece for [Activepieces](https://www.activepieces.com).
@@ -9,7 +9,7 @@ It looks up an IP address in a flow, and each action is a tool for Activepieces'
 
 ## Getting Started
 
-In Activepieces, open Settings, then My Pieces, choose Install Piece, and enter `activepieces-piece-vpndetection` with its [latest version on npm](https://www.npmjs.com/package/activepieces-piece-vpndetection). Then add the VPNDetection piece to a flow and connect it with an API key from the [console](https://app.vpndetection.io). A free key, with no card, answers the basics; a [paid plan](https://vpndetection.io/pricing), at the volume you need, adds the rest.
+In Activepieces, open Settings, then My Pieces, choose Install Piece, and enter `@vpndetection/activepieces-piece` with its [latest version on npm](https://www.npmjs.com/package/@vpndetection/activepieces-piece). Then add the VPNDetection piece to a flow and connect it with an API key from the [console](https://app.vpndetection.io). A free key, with no card, answers the basics; a [paid plan](https://vpndetection.io/pricing), at the volume you need, adds the rest.
 
 ## Actions
 
