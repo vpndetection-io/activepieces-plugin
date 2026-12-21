@@ -1,15 +1,15 @@
-# [<img src="https://s3.vpndetection.io/vpndetection-public/brand/mark.svg" alt="VPNDetection" height="28"/>](https://vpndetection.io/) VPNDetection Activepieces Piece
+# [<img src="https://s3.vpndetection.io/vpndetection-public/brand/mark.svg" alt="VPNDetection" height="28"/>](https://vpndetection.io/?utm_source=readme&utm_medium=referral&utm_campaign=activepieces-plugin) VPNDetection Activepieces Piece
 
 [![npm](https://img.shields.io/npm/v/@vpndetection/activepieces-piece)](https://www.npmjs.com/package/@vpndetection/activepieces-piece)
 [![license](https://img.shields.io/github/license/vpndetection-io/activepieces-plugin)](LICENSE)
 
-The official [VPNDetection](https://vpndetection.io) piece for [Activepieces](https://www.activepieces.com).
+The official [VPNDetection](https://vpndetection.io/?utm_source=readme&utm_medium=referral&utm_campaign=activepieces-plugin) piece for [Activepieces](https://www.activepieces.com).
 
 It looks up an IP address in a flow, and each action is a tool for Activepieces' agents and MCP servers too.
 
 ## Getting Started
 
-In Activepieces, open Settings, then My Pieces, choose Install Piece, and enter `@vpndetection/activepieces-piece` with its [latest version on npm](https://www.npmjs.com/package/@vpndetection/activepieces-piece). Then add the VPNDetection piece to a flow and connect it with an API key from the [console](https://app.vpndetection.io). A free key, with no card, answers the basics; a [paid plan](https://vpndetection.io/pricing), at the volume you need, adds the rest.
+In Activepieces, open Settings, then My Pieces, choose Install Piece, and enter `@vpndetection/activepieces-piece` with its [latest version on npm](https://www.npmjs.com/package/@vpndetection/activepieces-piece). Then add the VPNDetection piece to a flow and connect it with an API key from the [console](https://app.vpndetection.io/?utm_source=readme&utm_medium=referral&utm_campaign=activepieces-plugin). A free key, with no card, answers the basics; a [paid plan](https://vpndetection.io/pricing?utm_source=readme&utm_medium=referral&utm_campaign=activepieces-plugin), at the volume you need, adds the rest.
 
 ## Actions
 
@@ -37,7 +37,7 @@ There are official VPNDetection client libraries available for many languages in
 
 VPN Detection API: Accurate anonymity detection identifying VPNs, residential proxies, hosting servers, Tor nodes, CDNs, relays and more.
 
-[<picture><source media="(prefers-color-scheme: dark)" srcset="https://s3.vpndetection.io/vpndetection-public/brand/logo-dark.svg"><img src="https://s3.vpndetection.io/vpndetection-public/brand/logo.svg" alt="VPNDetection" height="40"/></picture>](https://vpndetection.io/)
+[<picture><source media="(prefers-color-scheme: dark)" srcset="https://s3.vpndetection.io/vpndetection-public/brand/logo-dark.svg"><img src="https://s3.vpndetection.io/vpndetection-public/brand/logo.svg" alt="VPNDetection" height="40"/></picture>](https://vpndetection.io/?utm_source=readme&utm_medium=referral&utm_campaign=activepieces-plugin)
 
 ## License
 
