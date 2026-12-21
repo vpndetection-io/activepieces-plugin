@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 0.0.5 - 2026-12-21
+
+### Fixes
+
+- Read the ISP proxy flag in Lookup IP and Lookup IPs ([`0b50319`](https://github.com/vpndetection-io/activepieces-plugin/commit/0b50319c27e5d4204a6c790c4eeedf21355b6989))
+
 ## 0.0.4 - 2026-12-16
 
 ### Fixes
