@@ -82,7 +82,7 @@ docker run --rm -v "$PWD:/app" -w /app -e CI=true oven/bun:1.4.4 bash scripts/bu
 
 ## Other Libraries
 
-There are official VPNDetection client libraries available for many languages including PHP, Python, Go, Java, and Ruby. See our GitHub at https://github.com/vpndetection-io for more.
+There are official VPNDetection client libraries available for many languages including PHP, Python, Go, Java, Ruby, and many popular frameworks such as Django, Rails, and Laravel. See our GitHub at https://github.com/vpndetection-io for more.
 
 ## About VPNDetection
 

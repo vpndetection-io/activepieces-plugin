@@ -2,6 +2,13 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 0.0.6 - 2026-12-24
+
+### Fixes
+
+- Never list a refused entry of Lookup IPs among its answers: `constructor` came back as an address with no flag set ([`0a85692`](https://github.com/vpndetection-io/activepieces-plugin/commit/0a856920220df5155a91acc5e94106960c5b6537))
+- Take only an address in Lookup IP: `myip` was answered for Activepieces' own server ([`0a85692`](https://github.com/vpndetection-io/activepieces-plugin/commit/0a856920220df5155a91acc5e94106960c5b6537))
+
 ## 0.0.5 - 2026-12-21
 
 ### Fixes
