@@ -2,6 +2,16 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 0.0.7 - 2026-12-24
+
+Update from any earlier version. If your server's way out opens TLS and signs it again with a certificate of your own, name that certificate's authority in `NODE_EXTRA_CA_CERTS` first, since lookups fail without it.
+
+### Fixes
+
+- Check the certificate of our API on every request: Activepieces' shared client doesn't, so somebody on the way could have read your key and answered in our place ([`29d1c7f`](https://github.com/vpndetection-io/activepieces-plugin/commit/29d1c7fa6ee050751fbedfc15e2350b6dbebbe9e))
+- Fail the step when what comes back is no JSON, which used to pass for an address with no flag set ([`29d1c7f`](https://github.com/vpndetection-io/activepieces-plugin/commit/29d1c7fa6ee050751fbedfc15e2350b6dbebbe9e))
+- Say that the API can't be reached, or what it answered, when a connection can't be saved for another reason than the key ([`29d1c7f`](https://github.com/vpndetection-io/activepieces-plugin/commit/29d1c7fa6ee050751fbedfc15e2350b6dbebbe9e))
+
 ## 0.0.6 - 2026-12-24
 
 ### Fixes
